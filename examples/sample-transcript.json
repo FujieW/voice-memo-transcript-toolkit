@@ -1,0 +1,31 @@
+{
+  "fileName": "q4-product-sync-iphone.m4a",
+  "durationSeconds": 48.6,
+  "detectedLanguage": "en",
+  "utterances": [
+    {
+      "speaker": "Speaker A",
+      "start": 0.42,
+      "end": 11.85,
+      "text": "Thanks everyone for hopping on. Let's quickly lock in the iPhone Voice Memos upload workflow before Friday's release."
+    },
+    {
+      "speaker": "Speaker B",
+      "start": 12.10,
+      "end": 25.44,
+      "text": "Agreed. Direct browser uploads to private object storage fixed the Safari memory crashes on 2-hour .m4a recordings. No MP3 conversion needed anymore."
+    },
+    {
+      "speaker": "Speaker A",
+      "start": 25.90,
+      "end": 37.20,
+      "text": "Awesome. Let's also make sure exported SRT and VTT captions stay under 42 characters per line so editors can drop them straight into Premiere Pro and CapCut."
+    },
+    {
+      "speaker": "Speaker B",
+      "start": 37.65,
+      "end": 48.20,
+      "text": "Done. I will finalize the speaker-labeled Word export template by Thursday at 3 PM and share the test recording in Slack."
+    }
+  ]
+}
