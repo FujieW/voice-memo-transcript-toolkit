@@ -82,6 +82,21 @@ python3 tools/m4a_inspector.py path/to/voice-memo.m4a
 
 ---
 
+## 4. Free Browser-Side Subtitle & Transcript Utilities (Zero Uploads)
+
+If you need quick subtitle format conversions or transcript cleanup without running Python locally, all five companion utilities run **100% client-side in your browser** (no account, no server upload, works offline) at **[TranscribeVoiceMemo Free Tools](https://transcribevoicememo.com/tools)**:
+
+| Free Browser Tool | Conversion / Operation | Best For | Processing |
+| :--- | :--- | :--- | :--- |
+| **[Free Subtitle & Transcript Tools Hub](https://transcribevoicememo.com/tools)** | Full suite directory | Quick access to all 5 zero-upload caption & transcript utilities | 100% Client-Side |
+| **[SRT to TXT Converter](https://transcribevoicememo.com/tools/srt-to-txt)** | `.srt` → clean `.txt` | Strip SubRip timestamps, merge fragmented lines into paragraphs, group speaker turns, or keep `[MM:SS]` markers | 100% Client-Side |
+| **[TXT to SRT Converter](https://transcribevoicememo.com/tools/txt-to-srt)** | Plain text → `.srt` | Turn scripts or plain transcripts into broadcast-safe 42-char `.srt` cues using speaking speed (WPM) or fixed cue duration | 100% Client-Side |
+| **[VTT to TXT Converter](https://transcribevoicememo.com/tools/vtt-to-txt)** | `.vtt` → clean `.txt` | Clean Zoom, Microsoft Teams, and YouTube WebVTT transcripts and merge consecutive lines from the same speaker | 100% Client-Side |
+| **[SRT to VTT Converter](https://transcribevoicememo.com/tools/srt-to-vtt)** | `.srt` → `.vtt` | Convert SubRip captions to HTML5-ready WebVTT (`WEBVTT` header + dot millisecond format) for web players | 100% Client-Side |
+| **[Subtitle Time Shifter](https://transcribevoicememo.com/tools/subtitle-shifter)** | `.srt` / `.vtt` timecode sync | Fix constant audio offset (`+/-` seconds/ms) and frame-rate drift (`23.976` / `24` / `25` / `29.97` FPS) in browser | 100% Client-Side |
+
+---
+
 ## Technical Reference
 
 Read [docs/iphone-m4a-transcription-guide.md](docs/iphone-m4a-transcription-guide.md) for iPhone `.m4a` bitrate sizing, why browser-side PCM decoding crashes iOS Safari on multi-hour files, and `.srt` vs `.vtt` specification details.
