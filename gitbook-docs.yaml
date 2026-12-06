@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Voice Memo & Subtitle Transcription Handbook
+  structure:
+    - type: space
+      key: voice-memo-handbook
+      title: Transcription Handbook
+      path: handbook
+      default: true
+      content:
+        directory: ./docs
